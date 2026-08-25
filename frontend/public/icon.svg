@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#143f20" />
+      <stop offset="50%" stop-color="#1f6533" />
+      <stop offset="100%" stop-color="#0e2b16" />
+    </linearGradient>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffdf70" />
+      <stop offset="60%" stop-color="#f7b624" />
+      <stop offset="100%" stop-color="#d46e04" />
+    </linearGradient>
+    <linearGradient id="leafGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#93d5a2" />
+      <stop offset="100%" stop-color="#359d4d" />
+    </linearGradient>
+    <filter id="shadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.25" />
+    </filter>
+  </defs>
+
+  <!-- Background Squircle -->
+  <rect width="512" height="512" rx="112" fill="url(#bgGrad)" />
+  <rect x="3" y="3" width="506" height="506" rx="110" stroke="#359d4d" stroke-width="3" stroke-opacity="0.35" fill="none" />
+
+  <g filter="url(#shadow)">
+    <!-- Bridge / Setu Arch -->
+    <path d="M 120 380 C 180 300, 332 300, 392 380 C 362 380, 310 335, 256 335 C 202 335, 150 380, 120 380 Z" fill="url(#goldGrad)" />
+    
+    <!-- Leaves (Agriculture) -->
+    <path d="M 256 310 C 190 310, 150 270, 140 230 C 190 230, 240 265, 256 310 Z" fill="url(#leafGrad)" />
+    <path d="M 256 310 C 322 310, 362 270, 372 230 C 322 230, 272 265, 256 310 Z" fill="url(#leafGrad)" />
+
+    <!-- Central Wheat Stem -->
+    <line x1="256" y1="120" x2="256" y2="360" stroke="url(#goldGrad)" stroke-width="12" stroke-linecap="round" />
+
+    <!-- Top Crown Grain -->
+    <ellipse cx="256" cy="115" rx="18" ry="30" fill="url(#goldGrad)" />
+
+    <!-- Grain Pairs -->
+    <!-- Level 1 -->
+    <ellipse cx="225" cy="155" rx="20" ry="32" transform="rotate(-32 225 155)" fill="url(#goldGrad)" />
+    <ellipse cx="287" cy="155" rx="20" ry="32" transform="rotate(32 287 155)" fill="url(#goldGrad)" />
+
+    <!-- Level 2 -->
+    <ellipse cx="218" cy="195" rx="22" ry="34" transform="rotate(-36 218 195)" fill="url(#goldGrad)" />
+    <ellipse cx="294" cy="195" rx="22" ry="34" transform="rotate(36 294 195)" fill="url(#goldGrad)" />
+
+    <!-- Level 3 -->
+    <ellipse cx="215" cy="238" rx="24" ry="36" transform="rotate(-38 215 238)" fill="url(#goldGrad)" />
+    <ellipse cx="297" cy="238" rx="24" ry="36" transform="rotate(38 297 238)" fill="url(#goldGrad)" />
+
+    <!-- Level 4 -->
+    <ellipse cx="220" cy="280" rx="22" ry="34" transform="rotate(-38 220 280)" fill="url(#goldGrad)" />
+    <ellipse cx="292" cy="280" rx="22" ry="34" transform="rotate(38 292 280)" fill="url(#goldGrad)" />
+  </g>
+</svg>
